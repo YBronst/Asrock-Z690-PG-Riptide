@@ -22,73 +22,20 @@
 	<string>1.1</string>
 	<key>IOKitPersonalities</key>
 	<dict>
-		<key>PXSX</key>
-		<dict>
-			<key>CFBundleIdentifier</key>
-			<string>com.dhinakg.USBToolBox.kext</string>
-			<key>IOClass</key>
-			<string>USBToolBox</string>
-			<key>IOMatchCategory</key>
-			<string>USBToolBox</string>
-			<key>IONameMatch</key>
-			<string>PXSX</string>
-			<key>IOProviderClass</key>
-			<string>IOPCIDevice</string>
-			<key>IOProviderMergeProperties</key>
-			<dict>
-				<key>port-count</key>
-				<data>
-				AwAAAA==
-				</data>
-				<key>ports</key>
-				<dict>
-					<key>HS01</key>
-					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						AwAAAA==
-						</data>
-						<key>usb-port-number</key>
-						<data>
-						AwAAAA==
-						</data>
-						<key>usb-port-type</key>
-						<integer>3</integer>
-					</dict>
-					<key>SS01</key>
-					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						AQAAAA==
-						</data>
-						<key>usb-port-number</key>
-						<data>
-						AQAAAA==
-						</data>
-						<key>usb-port-type</key>
-						<integer>3</integer>
-					</dict>
-				</dict>
-			</dict>
-		</dict>
 		<key>XHCI</key>
 		<dict>
 			<key>CFBundleIdentifier</key>
-			<string>com.dhinakg.USBToolBox.kext</string>
+			<string>com.apple.driver.AppleUSBHostMergeProperties</string>
 			<key>IOClass</key>
-			<string>USBToolBox</string>
-			<key>IOMatchCategory</key>
-			<string>USBToolBox</string>
+			<string>AppleUSBHostMergeProperties</string>
 			<key>IONameMatch</key>
 			<string>XHCI</string>
 			<key>IOProviderClass</key>
-			<string>IOPCIDevice</string>
+			<string>AppleUSBXHCIPCI</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
+				<key>kUSBMuxEnabled</key>
+				<true/>
 				<key>port-count</key>
 				<data>
 				GQAAAA==
@@ -97,12 +44,6 @@
 				<dict>
 					<key>HS01</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>9</integer>
-						<key>port</key>
-						<data>
-						AQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						AQAAAA==
@@ -112,27 +53,15 @@
 					</dict>
 					<key>HS02</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>0</integer>
-						<key>port</key>
-						<data>
-						AwAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						AwAAAA==
 						</data>
 						<key>usb-port-type</key>
-						<integer>0</integer>
+						<integer>255</integer>
 					</dict>
 					<key>HS03</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						BQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						BQAAAA==
@@ -142,12 +71,6 @@
 					</dict>
 					<key>HS04</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						BgAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						BgAAAA==
@@ -157,12 +80,6 @@
 					</dict>
 					<key>HS05</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						BwAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						BwAAAA==
@@ -172,12 +89,6 @@
 					</dict>
 					<key>HS06</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>255</integer>
-						<key>port</key>
-						<data>
-						CAAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						CAAAAA==
@@ -187,12 +98,6 @@
 					</dict>
 					<key>HS07</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>0</integer>
-						<key>port</key>
-						<data>
-						CQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						CQAAAA==
@@ -202,12 +107,6 @@
 					</dict>
 					<key>HS08</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>0</integer>
-						<key>port</key>
-						<data>
-						CgAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						CgAAAA==
@@ -217,12 +116,6 @@
 					</dict>
 					<key>SS01</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>9</integer>
-						<key>port</key>
-						<data>
-						EQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						EQAAAA==
@@ -232,12 +125,6 @@
 					</dict>
 					<key>SS02</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						FAAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						FAAAAA==
@@ -247,12 +134,6 @@
 					</dict>
 					<key>SS03</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						FQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						FQAAAA==
@@ -262,12 +143,6 @@
 					</dict>
 					<key>SS04</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>3</integer>
-						<key>port</key>
-						<data>
-						FgAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						FgAAAA==
@@ -277,12 +152,6 @@
 					</dict>
 					<key>SS05</key>
 					<dict>
-						<key>UsbConnector</key>
-						<integer>255</integer>
-						<key>port</key>
-						<data>
-						GQAAAA==
-						</data>
 						<key>usb-port-number</key>
 						<data>
 						GQAAAA==
@@ -292,12 +161,55 @@
 					</dict>
 				</dict>
 			</dict>
+			<key>model</key>
+			<string>MacPro7,1</string>
 		</dict>
-	</dict>
-	<key>OSBundleLibraries</key>
-	<dict>
-		<key>com.dhinakg.USBToolBox.kext</key>
-		<string>1.0.0</string>
+		<key>_SB.PC00.RP11.PXSX</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.apple.driver.AppleUSBHostMergeProperties</string>
+			<key>IOClass</key>
+			<string>AppleUSBHostMergeProperties</string>
+			<key>IOPropertyMatch</key>
+			<dict>
+				<key>pcidebug</key>
+				<string>7:0:0</string>
+			</dict>
+			<key>IOProviderClass</key>
+			<string>AppleUSBXHCIPCI</string>
+			<key>IOProviderMergeProperties</key>
+			<dict>
+				<key>kUSBMuxEnabled</key>
+				<true/>
+				<key>port-count</key>
+				<data>
+				AwAAAA==
+				</data>
+				<key>ports</key>
+				<dict>
+					<key>HS01</key>
+					<dict>
+						<key>usb-port-number</key>
+						<data>
+						AwAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+					<key>SS01</key>
+					<dict>
+						<key>usb-port-number</key>
+						<data>
+						AQAAAA==
+						</data>
+						<key>usb-port-type</key>
+						<integer>3</integer>
+					</dict>
+				</dict>
+			</dict>
+			<key>model</key>
+			<string>MacPro7,1</string>
+		</dict>
 	</dict>
 	<key>OSBundleRequired</key>
 	<string>Root</string>
