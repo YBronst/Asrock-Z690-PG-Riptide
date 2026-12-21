@@ -72,9 +72,13 @@ This repository is intended for personal use only and may be unstable on hardwar
   2. Enhanced platform security with *Control IOMMU Pre-boot Behavior*, *VT-d*, and *IOMMU* options.
 * **BIOS Setup:** Load Optimized Defaults.
 
-### 🗑️ Uninstalling Patches & Apps
-#### I. Reverting Root Patches
-Open the OCLP application, navigate to the **Post Install Root Patch** menu, and select **Revert Root Patches**. 
+### 🗑 Uninstalling Patches & Apps
+
+> **Tip:** Useful for users who want a clean, vanilla macOS installation without root patches, or for emergency recovery.
+>
+> **I. Open the OCLP application**, navigate to the **Post Install Root Patch** menu, and select **Revert Root Patches**.
+>
+> **II Run OCLP-Plus-Uninstaller.pkg;** this will remove the OCLP-Plus program from your computer. 
 * **Supported on Monterey and later.**
 * *Note: Big Sur does not support snapshot reversion and requires a full system reinstallation.*
 * *Reinstallation can be performed without data loss if the macOS installer version used is the same or newer.*
