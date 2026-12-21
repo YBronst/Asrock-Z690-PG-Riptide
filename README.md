@@ -118,6 +118,7 @@ All bootable EFI folder archives have been updated to the latest stable releases
 
 - **[Acidanthera](https://github.com)** — for OpenCorePkg, Lilu, VirtualSMC, WhateverGreen, and core Hackintosh kexts.
 - **[CloverHackyColor](https://github.com)** — for Clover Bootloader.
+- **[kgp-macPro](https://github.com/kgp-macPro)** - for BroadcomVTD-Tahoe.
 - **[laobamac](https://github.com/laobamac/SimpleBCM)** — for SimpleBCM, restoring standalone Broadcom Wi-Fi support on macOS Tahoe.
 - **[chris1111](https://github.com)** — for IOAudioHDA, providing native bootloader-injected HD Audio without AppleHDA patches.
 - **[Dortania](https://github.com)** — for OpenCore Legacy Patcher (OCLP) and invaluable community documentation.
