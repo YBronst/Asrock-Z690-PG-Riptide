@@ -732,8 +732,6 @@
                     <string>Internal@0,31,3</string>
                     <key>device_type</key>
                     <string>Audio device</string>
-                    <key>layout-id</key>
-                    <data>DAAAAA==</data>
                     <key>model</key>
                     <string>Alder Lake-S HD Audio Controller</string>
                 </dict>
@@ -983,6 +981,24 @@
                     <key>Arch</key>
                     <string>Any</string>
                     <key>BundlePath</key>
+                    <string>IOAudioHDA.kext</string>
+                    <key>Comment</key>
+                    <string>V2.0.0</string>
+                    <key>Enabled</key>
+                    <true/>
+                    <key>ExecutablePath</key>
+                    <string>Contents/MacOS/IOAudioHDA</string>
+                    <key>MaxKernel</key>
+                    <string>25.99.99</string>
+                    <key>MinKernel</key>
+                    <string>24.99.99</string>
+                    <key>PlistPath</key>
+                    <string>Contents/Info.plist</string>
+                </dict>
+                <dict>
+                    <key>Arch</key>
+                    <string>Any</string>
+                    <key>BundlePath</key>
                     <string>AppleALC.kext</string>
                     <key>Comment</key>
                     <string>V1.9.8</string>
@@ -991,27 +1007,9 @@
                     <key>ExecutablePath</key>
                     <string>Contents/MacOS/AppleALC</string>
                     <key>MaxKernel</key>
-                    <string>25.99.99</string>
+                    <string>24.99.99</string>
                     <key>MinKernel</key>
                     <string>10.11.0</string>
-                    <key>PlistPath</key>
-                    <string>Contents/Info.plist</string>
-                </dict>
-                <dict>
-                    <key>Arch</key>
-                    <string>Any</string>
-                    <key>BundlePath</key>
-                    <string>SimpleHDA.kext</string>
-                    <key>Comment</key>
-                    <string>V1.0.2</string>
-                    <key>Enabled</key>
-                    <true/>
-                    <key>ExecutablePath</key>
-                    <string>Contents/MacOS/SimpleHDA</string>
-                    <key>MaxKernel</key>
-                    <string>25.99.99</string>
-                    <key>MinKernel</key>
-                    <string>25.0.0</string>
                     <key>PlistPath</key>
                     <string>Contents/Info.plist</string>
                 </dict>
@@ -1145,13 +1143,13 @@
                     <key>Arch</key>
                     <string>Any</string>
                     <key>BundlePath</key>
-                    <string>HoRNDIS.kext</string>
+                    <string>TetherKit.kext</string>
                     <key>Comment</key>
-                    <string>V9.3 | Contents/MacOS/NootRX</string>
+                    <string>V1.0.0 | MacOS TetherKit</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
-                    <string>Contents/MacOS/HoRNDIS</string>
+                    <string>Contents/MacOS/TetherKit</string>
                     <key>MaxKernel</key>
                     <string></string>
                     <key>MinKernel</key>
