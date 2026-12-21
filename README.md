@@ -20,7 +20,7 @@ This repository is intended for personal use only and may be unstable on hardwar
 * **MB:** Asrock Z690 PG Riptide — [`More info`](https://pg.asrock.com/mb/Intel/Z690%20PG%20Riptide/index.ru.asp#Overview)
 * **RAM:** 64GB (2x32GB) DDR4 3200MHz Crucial Technology      
 * **GPU:** Radeon Sapphire Nitro+ RX 5700 XT 8G GDDR6 SE — [`More info`](https://www.sapphiretech.com/ru-ru/consumer/nitro-radeon-rx-5700-xt-se-8g-gddr6)
-* **SSD 1:** WD_BLACK SN850X 1000GB NVMe M.2 (PCIe 4.0) — macOS Tahoe 26.7.3 (25G342)
+* **SSD 1:** WD_BLACK SN850X 1000GB NVMe M.2 (PCIe 4.0) — macOS Tahoe 26.7.4 (25G429)
 * **SSD 2:** WD_BLACK SN850X 1000GB NVMe M.2 (PCIe 4.0) — Windows 11 (26H2)
 * **SSD 3:** Samsung 860 EVO 500GB (SATA-6 AHCI) — macOS Ventura 13.7.8 (22H730)
 * **Wi-Fi / BT:** BCM94360 FENVI FV-HB1200 AC PCI-E adapter
@@ -31,7 +31,8 @@ This repository is intended for personal use only and may be unstable on hardwar
 **No root patches are required anymore for macOS 26.xx.**
 
 * **SimpleBCM**: Restores Broadcom Wi-Fi support on macOS Tahoe.
-* **SimpleHDA**: Restores native AppleHDA on macOS Tahoe.
+* **IOAudioHDA**: Native HD Audio for Hackintosh, injected by the bootloader.
+  - One kext. Not a Lilu plugin. No AppleALC, no AppleHDA, no alcid.
 * **AppleVTD (IOMMU)**: Fully enabled (`DisableIoMapper = false` and `DisableIoMapperMapping = false`).
   * Modified **BroadcomVTD.kext** (with D11 rev 42/43 support for BCM94360 `14e4:43a0`).
   * Uses custom `SSDT-DMAR.aml` (Host Address Width = 39 / `0x27`).
