@@ -113,3 +113,13 @@ To completely remove the OCLP application (including `LaunchAgent` and `Privileg
 All bootable EFI folder archives have been updated to the latest stable releases:
 * [`⚛️ OpenCore Release 1.0.8`](https://github.com/acidanthera/OpenCorePkg/releases/download/1.0.8/OpenCore-1.0.8-RELEASE.zip)
 * [`🍀 Clover Release-5176`](https://github.com/YBronst/CloverBootloader/releases)
+
+## 🤝 Credits & Acknowledgments
+
+- **[Acidanthera](https://github.com)** — for OpenCorePkg, Lilu, VirtualSMC, WhateverGreen, and core Hackintosh kexts.
+- **[CloverHackyColor](https://github.com)** — for Clover Bootloader.
+- **[laobamac](https://github.com/laobamac/SimpleBCM)** — for SimpleBCM, restoring standalone Broadcom Wi-Fi support on macOS Tahoe.
+- **[chris1111](https://github.com)** — for IOAudioHDA, providing native bootloader-injected HD Audio without AppleHDA patches.
+- **[Dortania](https://github.com)** — for OpenCore Legacy Patcher (OCLP) and invaluable community documentation.
+- **[YBronst](https://github.com)** — for **OCLP-Plus**, EFI maintenance, ACPI/VTD adaptations, and ongoing development for this platform.
+
