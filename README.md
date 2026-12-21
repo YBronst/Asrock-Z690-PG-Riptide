@@ -80,16 +80,25 @@ This repository is intended for personal use only and may be unstable on hardwar
 >
 > **II Run OCLP-Plus-Uninstaller.pkg;** this will remove the OCLP-Plus program from your computer.
 >
-> #### III. Emergency Snapshot Reversion (via Terminal / Recovery)
+> **III. Emergency Snapshot Reversion (When macOS Won't Boot)**.
+>
+> - **If the primary macOS volume fails to boot after applying root patches**, boot into **another macOS installation** (e.g., on a secondary drive) or **macOS Recovery**.
+>  
+> **Open Terminal**, and **revert the broken APFS volume** to its last sealed snapshot:
+>
+> - **From another bootable macOS:**
+>
+ ```bash
+  sudo bless --mount "/Volumes/Your_Volume_Name" --bootefi --last-sealed-snapshot
+  ```
+> - **From macOS Recovery** (already running as `root`, so `sudo` is omitted):
+  ```bash
+  bless --mount "/Volumes/Your_Volume_Name" --bootefi --last-sealed-snapshot
+  ```
 
-- **If the system fails to boot** after applying root patches, you can revert the APFS volume to its last sealed snapshot from macOS Recovery or another bootable macOS volume:
+> **Note:** Replace `Your_Volume_Name` with the actual name of your unbootable macOS volume (check mounted volumes with `ls /Volumes`), then reboot.
 
-```bash
-sudo bless --mount "/Volumes/Your_Volume_Name" --bootefi --last-sealed-snapshot
-```
 
-- Replace `Your_Volume_Name` with the actual name of your target macOS volume (e.g., `Macintosh HD`).
-- After running the command, reboot the system to boot from the clean, unpatched snapshot.
  
 * **Supported on Monterey and later.**
 * *Note: Big Sur does not support snapshot reversion and requires a full system reinstallation.*
