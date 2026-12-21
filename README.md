@@ -78,7 +78,19 @@ This repository is intended for personal use only and may be unstable on hardwar
 >
 > **I. Open the OCLP application**, navigate to the **Post Install Root Patch** menu, and select **Revert Root Patches**.
 >
-> **II Run OCLP-Plus-Uninstaller.pkg;** this will remove the OCLP-Plus program from your computer. 
+> **II Run OCLP-Plus-Uninstaller.pkg;** this will remove the OCLP-Plus program from your computer.
+>
+> #### III. Emergency Snapshot Reversion (via Terminal / Recovery)
+
+- **If the system fails to boot** after applying root patches, you can revert the APFS volume to its last sealed snapshot from macOS Recovery or another bootable macOS volume:
+
+```bash
+sudo bless --mount "/Volumes/Your_Volume_Name" --bootefi --last-sealed-snapshot
+```
+
+- Replace `Your_Volume_Name` with the actual name of your target macOS volume (e.g., `Macintosh HD`).
+- After running the command, reboot the system to boot from the clean, unpatched snapshot.
+ 
 * **Supported on Monterey and later.**
 * *Note: Big Sur does not support snapshot reversion and requires a full system reinstallation.*
 * *Reinstallation can be performed without data loss if the macOS installer version used is the same or newer.*
