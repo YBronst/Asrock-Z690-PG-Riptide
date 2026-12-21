@@ -122,5 +122,5 @@ All bootable EFI folder archives have been updated to the latest stable releases
 - **[laobamac](https://github.com/laobamac/SimpleBCM)** — for SimpleBCM, restoring standalone Broadcom Wi-Fi support on macOS Tahoe.
 - **[chris1111](https://github.com)** — for IOAudioHDA, providing native bootloader-injected HD Audio without AppleHDA patches.
 - **[Dortania](https://github.com)** — for OpenCore Legacy Patcher (OCLP) and invaluable community documentation.
-- **[YBronst](https://github.com)** — for **OCLP-Plus**, EFI maintenance, ACPI/VTD adaptations, and ongoing development for this platform.
+- **[YBronst](https://github.com/YBronst)** — for **OCLP-Plus**, EFI maintenance, ACPI/VTD adaptations, and ongoing development for this platform.
 
